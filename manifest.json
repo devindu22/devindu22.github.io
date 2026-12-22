@@ -1,0 +1,24 @@
+{
+  "name": "Devindu Malshan - AI & Software Architect",
+  "short_name": "Devindu",
+  "description": "Portfolio of Devindu Malshan - AI Systems Engineer & Software Architect",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -353,6 +353,7 @@
         .dv-dock button:hover { transform: translateY(-10px) scale(1.2); } .dv-dock button.on { outline: 2px solid #38bdf8; outline-offset: 2px; }
         .dv-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.04); text-align: left; transition: all .25s; }
         .dv-row:hover, .dv-row.on { background: rgba(14,165,233,.14); border-color: rgba(56,189,248,.5); transform: translateX(4px); }
+        @media (min-width: 1024px) { #dvList { max-height: 760px; overflow-y: auto; padding-right: 4px; } }
         #showroom::before { background: radial-gradient(700px 450px at 80% 30%, rgba(236,72,153,.12), transparent 70%), radial-gradient(600px 400px at 10% 80%, rgba(14,165,233,.13), transparent 70%); }
         /* ===== Navbar ===== */
         @property --ang { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
@@ -2048,6 +2049,72 @@
                         <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">PassCheck</span>
                     </button>
 
+                    <!-- App 12: Gedara -->
+                    <button onclick="openAppModal(11)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon12.png" alt="Gedara"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Gedara</span>
+                    </button>
+
+                    <!-- App 13: Suwa -->
+                    <button onclick="openAppModal(12)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon13.png" alt="Suwa"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Suwa</span>
+                    </button>
+
+                    <!-- App 14: Gaman -->
+                    <button onclick="openAppModal(13)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon14.png" alt="Gaman"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Gaman</span>
+                    </button>
+
+                    <!-- App 15: Nivahana -->
+                    <button onclick="openAppModal(14)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon15.png" alt="Nivahana"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Nivahana</span>
+                    </button>
+
+                    <!-- App 16: Kade -->
+                    <button onclick="openAppModal(15)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon16.png" alt="Kade"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Kade</span>
+                    </button>
+
+                    <!-- App 17: Wagawa -->
+                    <button onclick="openAppModal(16)"
+                        class="group flex flex-col items-center focus:outline-none transition-all duration-300">
+                        <div class="relative p-1 rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
+                            <img src="assets/icons/icon17.png" alt="Wagawa"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border border-white/10 shadow-lg group-hover:border-indigo-400 group-hover:shadow-[0_0_25px_rgba(129,140,248,0.7)] transition-all duration-300"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\' viewBox=\'0 0 80 80\'><rect width=\'80\' height=\'80\' rx=\'16\' fill=\'%23090d16\'/><text x=\'50%\' y=\'55%\' font-family=\'sans-serif\' font-size=\'14\' fill=\'%23818cf8\' text-anchor=\'middle\'>APP 11</text></svg>';">
+                        </div>
+                        <span class="mt-2 text-[11px] font-mono text-gray-400 group-hover:text-indigo-400 transition-colors truncate max-w-[80px]">Wagawa</span>
+                    </button>
+
                 </div>
             </div>
         </section>
@@ -3018,6 +3085,48 @@
                 icon: "assets/icons/icon11.png",
                 github: "https://github.com/devindu22/PassCheck-By-DM.git",
                 desc: "Mobile event management app for issuing secure QR pass tickets and real-time gatekeeper camera verification."
+            },
+            {
+                title: "Gedara \u2014 Household money planner",
+                tag: "Personal Finance PWA",
+                icon: "assets/icons/icon12.png",
+                github: "https://github.com/gedara-app/gedara-app.github.io.git",
+                desc: "Household money planner for Sri Lankan homes: bills, balances, forecasts and reading of pasted utility and bank SMS messages."
+            },
+            {
+                title: "Suwa \u2014 Family medicine and clinic companion",
+                tag: "Healthcare PWA",
+                icon: "assets/icons/icon13.png",
+                github: "https://github.com/suwa-app/suwa-app.github.io.git",
+                desc: "Medicine schedules, clinic dates, test result trends and an emergency card, with passphrase encryption and family check-in reports."
+            },
+            {
+                title: "Gaman \u2014 Small-shop delivery tracker",
+                tag: "Logistics PWA",
+                icon: "assets/icons/icon14.png",
+                github: "https://github.com/gaman-app/gaman-app.github.io.git",
+                desc: "Delivery tracker with shop and rider roles, route order, proof of delivery and cash collected. Jobs pass between phones as messages."
+            },
+            {
+                title: "Nivahana \u2014 Guesthouse manager",
+                tag: "Tourism & Hospitality PWA",
+                icon: "assets/icons/icon15.png",
+                github: "https://github.com/nivahana-app/nivahana-app.github.io.git",
+                desc: "Room calendar that blocks double bookings, guest bills and occupancy charts for small guesthouses."
+            },
+            {
+                title: "Kade \u2014 Shop billing and stock",
+                tag: "Retail PWA",
+                icon: "assets/icons/icon16.png",
+                github: "https://github.com/kade-sl-app/kade-sl-app.github.io.git",
+                desc: "Billing and stock app with camera barcode scanning, low-stock warnings, a credit book and daily sales reports."
+            },
+            {
+                title: "Wagawa \u2014 Crop planner for small plots",
+                tag: "Agriculture PWA",
+                icon: "assets/icons/icon17.png",
+                github: "https://github.com/wagawa-app/wagawa-app.github.io.git",
+                desc: "Planting dates, costs, harvests and profit per plot, in English and Sinhala."
             }
         ];
 
@@ -3425,12 +3534,18 @@
                 ['GanttMaster', 'https://ganttmaster.netlify.app/', 'fa-chart-gantt', '#06b6d4', '#155e75', 'laptop', 'Gantt chart planner'],
                 ['Task Calendar', 'https://task-calendar-by-dm.netlify.app/', 'fa-calendar-check', '#ef4444', '#7f1d1d', 'laptop', 'Task and calendar planner'],
                 ['ASCII Studio', 'https://ascii-studio-by-dm.netlify.app/', 'fa-terminal', '#22c55e', '#052e16', 'laptop', 'ASCII art studio'],
-                ['PassCheck', 'https://passcheckbydm.netlify.app/', 'fa-ticket', '#8b5cf6', '#3730a3', 'phone', 'Pass management for event managers, hosts and venue organizers']];
+                ['PassCheck', 'https://passcheckbydm.netlify.app/', 'fa-ticket', '#8b5cf6', '#3730a3', 'phone', 'Pass management for event managers, hosts and venue organizers'],
+                ['Gedara', 'https://gedara-app.github.io/', 'fa-wallet', '#0f766e', '#0f3d3e', 'phone', 'Household money planner'],
+                ['Suwa', 'https://suwa-app.github.io/', 'fa-heart-pulse', '#2563eb', '#1e3a8a', 'phone', 'Family medicine and clinic companion'],
+                ['Gaman', 'https://gaman-app.github.io/', 'fa-truck', '#d97706', '#1d2128', 'phone', 'Small-shop delivery tracker'],
+                ['Nivahana', 'https://nivahana-app.github.io/', 'fa-bed', '#0d9488', '#0b4f54', 'laptop', 'Guesthouse manager'],
+                ['Kade', 'https://kade-sl-app.github.io/', 'fa-store', '#a21caf', '#4a1f4f', 'phone', 'Shop billing and stock'],
+                ['Wagawa', 'https://wagawa-app.github.io/', 'fa-seedling', '#65a30d', '#2f5d34', 'phone', 'Crop planner for small plots']];
             const S = { mode: 'phone', cur: -1 }, $ = id => document.getElementById(id);
             const grad = a => 'background:linear-gradient(145deg,' + a[3] + ',' + a[4] + ')';
             const clock = () => { const c = $('dvClock'); if (c) { const d = new Date(); c.textContent = d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); } };
             const frame = (u, w) => '<div class="dv-fit" data-w="' + w + '"><div class="dv-load"><div class="dv-spin"></div><span>Loading live app...</span><small class="text-[10px] opacity-70 px-6 text-center">Slow? Use "Open in new tab".</small></div>' +
-                '<iframe class="dv-frame" src="' + u + '" allow="geolocation; fullscreen; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads" onload="this.previousElementSibling.classList.add(\'off\')"></iframe></div>';
+                '<iframe class="dv-frame" src="' + u + '" allow="geolocation; camera; fullscreen; clipboard-write" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads" onload="this.previousElementSibling.classList.add(\'off\')"></iframe></div>';
             const fit = () => document.querySelectorAll('.dv-fit').forEach(f => {
                 const w = +f.dataset.w, sc = f.clientWidth / w, fr = f.querySelector('iframe'); if (!f.clientWidth) return;
                 fr.style.width = w + 'px'; fr.style.height = (f.clientHeight / sc + 22) + 'px'; fr.style.transform = 'scale(' + sc + ')'; // extra 22px is clipped, so a horizontal scrollbar never shows
